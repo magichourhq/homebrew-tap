@@ -1,26 +1,26 @@
 class Mh < Formula
   desc "Magic Hour command-line tool"
   homepage "https://github.com/magichourhq/magic-hour-cli"
-  version "0.0.23"
+  version "0.0.24"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.23/mh_0.0.23_darwin_arm64.tar.gz"
-      sha256 "db1f74f76fccb93b968624842ad35c98baaae496d5b32e9676f8a83de6e63c82"
+      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.24/mh_0.0.24_darwin_arm64.tar.gz"
+      sha256 "a089696b109f18830bf848620ec919169aa087112ee09b8647cce2dff9d8272d"
     else
-      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.23/mh_0.0.23_darwin_amd64.tar.gz"
-      sha256 "a143d462a71e5c4d7a39f68c34e3795896a647d58e1b9b3b1361c327867771f3"
+      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.24/mh_0.0.24_darwin_amd64.tar.gz"
+      sha256 "f75761fdf01ea9d6635c7c833a80189560f2670f5a676e6f09f56c2497bb49e2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.23/mh_0.0.23_linux_arm64.tar.gz"
-      sha256 "310d3e2ceb00f80321f3c85e260aeaddaef0abce8697e508c1226dfbdf4290b5"
+      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.24/mh_0.0.24_linux_arm64.tar.gz"
+      sha256 "92a5907ba240397414736f3a323014ba13fd871824ba988c69ca5e151708f4b8"
     else
-      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.23/mh_0.0.23_linux_amd64.tar.gz"
-      sha256 "fa7fc000f1a38155fbf77826b19ee5df250e9fa8b762738096c87e09654f3658"
+      url "https://github.com/magichourhq/magic-hour-cli/releases/download/v0.0.24/mh_0.0.24_linux_amd64.tar.gz"
+      sha256 "73a0ddf8b0775cb740228c68e06a67b3a116789aa85750812cecc062e41c3411"
     end
   end
 
